@@ -127,3 +127,11 @@ opal.google.com
 generativelanguage.googleapis.com
 geller-pa.googleapis.com
 stitch.withgoogle.com
+
+// Google-AI (itdog)
+geller-pa.googleapis.com
+proactivebackend-pa.googleapis.com
+makersuite.google.com
+clients6.google.com
+firebaseinstallations.googleapis.com
+speechs3proto2-pa.googleapis.com
